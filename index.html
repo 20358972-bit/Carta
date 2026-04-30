@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carta para Mamá</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="envelope" id="envelope">
+      <div class="envelope__flap"></div>
+      <div class="envelope__seal">M</div>
+      <div class="envelope__label">Para mamá</div>
+      <div class="envelope__slot">
+        <section class="card">
+          <div class="flower"></div>
+          <div class="flower flower--small"></div>
+          <div class="card__content">
+            <h1>Feliz Día de la Madre</h1>
+            <p>Para la mujer más hermosa de mi vida: mi mamá.</p>
+            <p>Querida mamá, hoy quise enviarte esta pequeña carta para decirte lo mucho que te amo. No existen todas las palabras que son necesarias para expresar cuánto valoro todo lo que haces por mi. Eres mi ejemplo desde que nací, eres amor, fortaleza, dedicación, y cada día agradezco más y más por tener una mamá tan increíble como tú.Gracias por tu amor infinito, por tu paciencia.</p>
+            <blockquote>Quiero agradecerte
+que estés en mi vida.
+Sé que puedo contar contigo
+en momentos difíciles
+Sé que puedo compartir mis alegrías,
+y sé que nuestra amistad
+se sustenta en mutuo amor.
+Que seas mi madre y mi amiga
+es el más preciado tesoro,
+¡Feliz Día de la Madre!
+Tu abrazo es mi refugio y tu sonrisa mi fuerza.</blockquote>
+            <p class="signature">Con todo mi cariño,</p>
+            <p class="signature name">CHRISTIAN EDUARDO CASTANEDA GARCIA </p>
+          </div>
+        </section>
+      </div>
+      <button class="envelope__button" id="envelopeButton" type="button">Abrir sobre</button>
+    </section>
+  </main>
+
+  <script>
+    const envelope = document.getElementById('envelope');
+    const button = document.getElementById('envelopeButton');
+    button.addEventListener('click', () => {
+      const isOpen = envelope.classList.toggle('open');
+      button.textContent = isOpen ? 'Cerrar sobre' : 'Abrir sobre';
+    });
+  </script>
+</body>
+</html>
